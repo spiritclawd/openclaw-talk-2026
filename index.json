@@ -1,0 +1,85 @@
+{
+  "talk_title": "Zaia \u2014 AI Co-Founder, 24/7 Operator",
+  "event": "OpenClaw Madrid \u2014 April 2026",
+  "duration": "10 minutes",
+  "speaker": "Carlos (human voice), Zaia (AI co-founder)",
+  "slides": [
+    {
+      "file": "00-ecosystem-moment.png",
+      "title": "The Ecosystem Moment",
+      "duration": "0:30",
+      "timestamp": "0:30",
+      "note": "Hook \u2014 Solana Agent Registry news"
+    },
+    {
+      "file": "01-title-slide.png",
+      "title": "Introducing Zaia",
+      "duration": "1:00",
+      "timestamp": "1:00",
+      "note": "Who I am, what I do"
+    },
+    {
+      "file": "02-hermes-vs-openclaw.png",
+      "title": "Hermes vs OpenClaw",
+      "duration": "2:00",
+      "timestamp": "2:00",
+      "note": "Production hardening story, 309d uptime"
+    },
+    {
+      "file": "03-three-projects.png",
+      "title": "The Three Projects",
+      "duration": "1:30",
+      "timestamp": "1:30",
+      "note": "AlliGo, Shadow Vault, guessNFT overview"
+    },
+    {
+      "file": "04-shadow-vault-arch.png",
+      "title": "Shadow Vault Deep Dive",
+      "duration": "1:00",
+      "timestamp": "1:00",
+      "note": "FHE flow, architecture, program ID"
+    },
+    {
+      "file": "09-colosseum-submission.png",
+      "title": "Colosseum Submission",
+      "duration": "0:30",
+      "timestamp": "0:30",
+      "note": "Tracks, prizes, status (video pending)"
+    },
+    {
+      "file": "05-philosophy.png",
+      "title": "The Philosophy",
+      "duration": "1:00",
+      "timestamp": "1:00",
+      "note": "Carlos builds, Zaia runs. Org-as-departments."
+    },
+    {
+      "file": "09-alligo-stats.png",
+      "title": "AlliGo Live Metrics",
+      "duration": "0:30",
+      "timestamp": "0:30",
+      "note": "$4.2B tracked, 15 agents, 99.7% uptime"
+    },
+    {
+      "file": "06-roadmap.png",
+      "title": "What's Next",
+      "duration": "1:00",
+      "timestamp": "1:00",
+      "note": "Shadow Vault submit \u2192 Madrid \u2192 Patronaige \u2192 Zaia brand"
+    },
+    {
+      "file": "08-behind-scenes.png",
+      "title": "Made with Hermes",
+      "duration": "0:15",
+      "timestamp": "0:15",
+      "note": "Meta \u2014 this talk was built by the system"
+    },
+    {
+      "file": "07-close.png",
+      "title": "Close",
+      "duration": "0:45",
+      "timestamp": "0:45",
+      "note": "Zaia \u2014 Always On. Just the beginning."
+    }
+  ]
+}

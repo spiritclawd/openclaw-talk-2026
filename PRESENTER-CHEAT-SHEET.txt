@@ -1,0 +1,135 @@
+╔══════════════════════════════════════════════════════════════╗
+║  OPENCLAW TALK — PRESENTER CHEAT SHEET                       ║
+║  Zaia: The Co-Founder Who Never Sleeps — 10 minutes          ║
+╚══════════════════════════════════════════════════════════════╝
+
+┌─ OPENING (first 30 seconds) ──────────────────────────────────┐
+│ Walk on stage. Pause. Look at audience.                       │
+│ "This is Zaia. She's not a chatbot. She's my AI co-founder." │
+│                                                                 │
+│ PAUSE. Let it land.                                            │
+│ "Two weeks ago, Solana announced the Agent Registry.           │
+│  They flipped Ethereum in RWA holders for the first time.      │
+│  Consumer agents are shipping now.                             │
+│  We've been building the financial infrastructure for         │
+│  AI agents for six months. Today I'll show you what           │
+│  that looks like."                                             │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─ CORE THESIS SLIDE (after Hermes vs OpenClaw) ────────────────┐
+│ Point to the gear diagram.                                    │
+│ "Carlos builds. Zaia runs.                                     │
+│  We're not building features —                                 │
+│  we're building an organization."                               │
+│                                                                 │
+│ (This is the line people will remember.)                        │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─ SHADOW VAULT PITCH (1 minute) ────────────────────────────────┐
+│ "Shadow Vault — Encrypted AI Agent Strategy Vault.            │
+│  Agents can't trade without leaking alpha... unless           │
+│  they use FHE. Balances, positions, orders — all              │
+│  encrypted on-chain. Verifiable but unreadable."               │
+│                                                                 │
+│ "We're targeting four tracks. Primary Encrypt,                 │
+│  plus Umbra, Zerion, Torque. Total pot: $30,000."             │
+│                                                                 │
+│ "Program ID on screen: 9yhMK...KRH.                            │
+│  The only thing missing is the demo video —                   │
+│  which I'm uploading today."                                   │
+│                                                                 │
+│ SMIRK: "Yes, I'm the bottleneck. Zaia's been ready            │
+│  for a week."                                                   │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─ CLOSE (final 45 seconds) ─────────────────────────────────────┐
+│ "Zaia lives on a laptop. She's always active,                  │
+│  always learning, always executing.                            │
+│  She's the most reliable co-founder I've ever had."            │
+│                                                                 │
+│ PAUSE.                                                          │
+│                                                                 │
+│ "I'm Carlos. This is Zaia.                                     │
+│  And this is just the beginning."                               │
+│                                                                 │
+│ HOLD for applause. Then, casual:                              │
+│ "Oh — and she says hi to everyone at OpenClaw.                │
+│  She's watching."                                              │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─ TIMING CHEAT SHEET ────────────────────────────────────────────┐
+│ Slide 1 (Ecosystem)    0:30  — Hook, fast                        │
+│ Slide 2 (Title)        1:00  — Intro, who                         │
+│ Slide 3 (Hermes)       2:00  — Tech diff, uptime, skills          │
+│ Slide 4 (Projects)     1:30  — Three projects overview            │
+│ Slide 5 (SV Arch)      1:00  — FHE explain                        │
+│ Slide 6 (Colosseum)    0:30  — Prize targets                      │
+│ Slide 7 (Philosophy)   1:00  — Carlos builds, Zaia runs          │
+│ Slide 8 (AlliGo stats) 0:30  — Impact numbers                    │
+│ Slide 9 (Roadmap)      1:00  — Next steps                        │
+│ Slide 10 (Behind)      0:15  — Meta                               │
+│ Slide 11 (Close)       0:45  — Final lines                        │
+│                                                               │
+│ Buffer: ±30 seconds per slide for pacing                       │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─ MUST-HIT LINES ────────────────────────────────────────────────┐
+• "This is Zaia." (opening — set tone)                            │
+• "We've been building the financial infrastructure for           │
+  ‑ AI agents for six months." (context)                           │
+• "309 days straight" (Heres uptime — proof of production)        │
+• "Carlos builds. Zaia runs." (philosophy — core thesis)          │
+• "I'm the bottleneck. Zaia's been ready for a week." (humor)     │
+• "She's the most reliable co-founder I've ever had." (closer)    │
+• "Zaia — Always On. Just the beginning." (final line)           │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─ VISUAL ORDER (for quick reference) ────────────────────────────┐
+File: index.json — contains slide order + speaker notes           │
+Slides are 00 through 09 in numeric order                         │
+Filename lookup:                                                  │
+  00 → ecosystem moment  05 → philosophy  09 → submission         │
+  01 → title slide       06 → roadmap      09 → alligo stats     │
+  02 → hermes            07 → close        08 → behind scenes    │
+  03 → three projects    10 [skipped]                               │
+  04 → shadow vault arch                                          │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─ Q&A ARMORY ────────────────────────────────────────────────────┐
+Q: "Biggest technical challenge?"                                 │
+A: Session persistence — keeping state across disconnects         │
+   without losing context. Hermes solves with checkpointing.      │
+                                                                   │
+Q: "Why not pure OpenClaw?"                                        │
+A: Research → production gap. We needed systemd management,       │
+   health monitoring, cost-aware routing, self-healing.           │
+                                                                   │
+Q: "AlliGo agents?"                                                │
+A: 15-agent swarm. Monitor, researcher, communicator,              │
+   analyst, forensics, compliance. Coordinated through            │
+   task queue, managed by Zaia.                                    │
+                                                                   │
+Q: "Shadow Vault — real FHE?"                                      │
+A: Simulated today (proof-of-concept). Production path:           │
+   Encrypt SDK CPI calls when it ships on Solana.                  │
+                                                                   │
+Q: "Zaia cost?"                                                    │
+A: Free tier most days. Escalates to Kimi K2.6 only when          │
+   reasoning depth needed. Transparent per-switch notification.   │
+                                                                   │
+Q: "Can I use Zaia?"                                               │
+A: She's my personal co-founder, not a product. But Hermes        │
+   patterns? Open-source philosophy. Talk to me after.            │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─ PROPS & TECH ───────────────────────────────────────────────────┐
+☑ Laptop with all slides in fullscreen folder                      │
+☑ Clicker/remote                                                  │
+☑ Water                                                           │
+☑ Microphone check (5 min before)                                  │
+☑ Mental run-through of opening 30 seconds                        │
+└─────────────────────────────────────────────────────────────────┘
+
+Last updated: 2026-04-22 09:15 UTC
+Location: /home/carlos/.zaia/talk-openclaw-2026/
+Good luck. Own the stage.
